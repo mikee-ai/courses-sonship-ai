@@ -1,0 +1,695 @@
+{
+  "courses": [
+    {
+      "slug": "faith",
+      "title": "Faith",
+      "subtitle": "The nature, growth, and substance of biblical faith.",
+      "description": "A complete teaching series on faith — what it is, the four kinds of faith, how faith grows, and how it is brought into reality by the spoken Word of God.",
+      "cover": "courses/faith/cover.png",
+      "workbook": "courses/faith/workbook.pdf",
+      "lesson_count": 25,
+      "og": "courses/faith/og.png"
+    },
+    {
+      "slug": "living-kingdom",
+      "title": "The Living Kingdom",
+      "subtitle": "The sevenfold Spirit of the Lord and the Kingdom that lives.",
+      "description": "A journey into the living Kingdom of God and the seven Spirits of the Lord — the Spirit of rest, wisdom, understanding, counsel, might, and knowledge.",
+      "cover": "courses/living-kingdom/cover.png",
+      "workbook": null,
+      "lesson_count": 17,
+      "og": "courses/living-kingdom/og.png"
+    },
+    {
+      "slug": "sonship",
+      "title": "Sonship",
+      "subtitle": "Discover the power to become a son of God.",
+      "description": "From servant to mature son — the new creation, the blood of Jesus, three reasons Jesus came, and the proof and calling of your sonship. Includes the School of Ministry Sonship Workbook.",
+      "cover": "courses/sonship/cover.png",
+      "workbook": "courses/sonship/workbook.pdf",
+      "lesson_count": 10,
+      "og": "courses/sonship/og.png"
+    },
+    {
+      "slug": "word-of-god",
+      "title": "The Word of God",
+      "subtitle": "God's revelation to us of His living Word.",
+      "description": "Ten sessions on the power of God's Word — His revelation, talking to the downcast soul, our position over principalities and powers, repentance, the living Kingdom, and eternal life.",
+      "cover": "courses/word-of-god/cover.png",
+      "workbook": "courses/word-of-god/workbook.pdf",
+      "lesson_count": 10,
+      "og": "courses/word-of-god/og.png"
+    },
+    {
+      "slug": "mastering-the-human-mind",
+      "title": "Mastering the Human Mind",
+      "subtitle": "Renewing and mastering the mind in light of Scripture.",
+      "description": "A practical teaching series on understanding and mastering the human mind — eight lessons that follow the Mastering the Human Mind manual.",
+      "cover": "courses/mastering-the-human-mind/cover.png",
+      "workbook": "courses/mastering-the-human-mind/workbook.pdf",
+      "lesson_count": 9,
+      "og": "courses/mastering-the-human-mind/og.png"
+    }
+  ],
+  "lessons": [
+    {
+      "course": "faith",
+      "n": 1,
+      "title": "Faith Introduction",
+      "audio": "courses/faith/audio/01.mp3",
+      "transcript": "courses/faith/transcripts/01.txt",
+      "duration": "5:35",
+      "card": "courses/faith/cards/01.png"
+    },
+    {
+      "course": "faith",
+      "n": 2,
+      "title": "The Basic Keys To Faith",
+      "audio": "courses/faith/audio/02.mp3",
+      "transcript": "courses/faith/transcripts/02.txt",
+      "duration": "12:19",
+      "card": "courses/faith/cards/02.png"
+    },
+    {
+      "course": "faith",
+      "n": 3,
+      "title": "Four Kinds Of faith",
+      "audio": "courses/faith/audio/03.mp3",
+      "transcript": "courses/faith/transcripts/03.txt",
+      "duration": "4:13",
+      "card": "courses/faith/cards/03.png"
+    },
+    {
+      "course": "faith",
+      "n": 4,
+      "title": "faith the Substance of Things Hoped For The Evidence Of Things Not Seen",
+      "audio": "courses/faith/audio/04.mp3",
+      "transcript": "courses/faith/transcripts/04.txt",
+      "duration": "15:59",
+      "card": "courses/faith/cards/04.png"
+    },
+    {
+      "course": "faith",
+      "n": 5,
+      "title": "Faith Described As Measurable",
+      "audio": "courses/faith/audio/05.mp3",
+      "transcript": "courses/faith/transcripts/05.txt",
+      "duration": "13:53",
+      "card": "courses/faith/cards/05.png"
+    },
+    {
+      "course": "faith",
+      "n": 6,
+      "title": "Faith has The Ability To Grow",
+      "audio": "courses/faith/audio/06.mp3",
+      "transcript": "courses/faith/transcripts/06.txt",
+      "duration": "7:45",
+      "card": "courses/faith/cards/06.png"
+    },
+    {
+      "course": "faith",
+      "n": 7,
+      "title": "Faith Is The Direct Result Of Gods Word Being Ministered",
+      "audio": "courses/faith/audio/07.mp3",
+      "transcript": "courses/faith/transcripts/07.txt",
+      "duration": "4:51",
+      "card": "courses/faith/cards/07.png"
+    },
+    {
+      "course": "faith",
+      "n": 8,
+      "title": "Faith Will Purify The Heart Of The Gentiles",
+      "audio": "courses/faith/audio/08.mp3",
+      "transcript": "courses/faith/transcripts/08.txt",
+      "duration": "2:13",
+      "card": "courses/faith/cards/08.png"
+    },
+    {
+      "course": "faith",
+      "n": 9,
+      "title": "Faith Described As Being",
+      "audio": "courses/faith/audio/09.mp3",
+      "transcript": "courses/faith/transcripts/09.txt",
+      "duration": "20:07",
+      "card": "courses/faith/cards/09.png"
+    },
+    {
+      "course": "faith",
+      "n": 10,
+      "title": "Man Described As being",
+      "audio": "courses/faith/audio/10.mp3",
+      "transcript": "courses/faith/transcripts/10.txt",
+      "duration": "10:44",
+      "card": "courses/faith/cards/10.png"
+    },
+    {
+      "course": "faith",
+      "n": 11,
+      "title": "The Essential Aspect Of Faith",
+      "audio": "courses/faith/audio/11.mp3",
+      "transcript": "courses/faith/transcripts/11.txt",
+      "duration": "8:35",
+      "card": "courses/faith/cards/11.png"
+    },
+    {
+      "course": "faith",
+      "n": 12,
+      "title": "The Christian Lifestyle Part 1",
+      "audio": "courses/faith/audio/12.mp3",
+      "transcript": "courses/faith/transcripts/12.txt",
+      "duration": "27:20",
+      "card": "courses/faith/cards/12.png"
+    },
+    {
+      "course": "faith",
+      "n": 13,
+      "title": "The Christian Lifestyle part 2",
+      "audio": "courses/faith/audio/13.mp3",
+      "transcript": "courses/faith/transcripts/13.txt",
+      "duration": "22:05",
+      "card": "courses/faith/cards/13.png"
+    },
+    {
+      "course": "faith",
+      "n": 14,
+      "title": "Christians United In A Community Of Faith",
+      "audio": "courses/faith/audio/14.mp3",
+      "transcript": "courses/faith/transcripts/14.txt",
+      "duration": "3:55",
+      "card": "courses/faith/cards/14.png"
+    },
+    {
+      "course": "faith",
+      "n": 15,
+      "title": "The results Of Faith To Believe",
+      "audio": "courses/faith/audio/15.mp3",
+      "transcript": "courses/faith/transcripts/15.txt",
+      "duration": "31:56",
+      "card": "courses/faith/cards/15.png"
+    },
+    {
+      "course": "faith",
+      "n": 16,
+      "title": "Faith Brought To Reality By The Spoken Word Part 1",
+      "audio": "courses/faith/audio/16.mp3",
+      "transcript": "courses/faith/transcripts/16.txt",
+      "duration": "9:51",
+      "card": "courses/faith/cards/16.png"
+    },
+    {
+      "course": "faith",
+      "n": 17,
+      "title": "Faith Brought To Reality By The Spoken Word Part 2",
+      "audio": "courses/faith/audio/17.mp3",
+      "transcript": "courses/faith/transcripts/17.txt",
+      "duration": "34:52",
+      "card": "courses/faith/cards/17.png"
+    },
+    {
+      "course": "faith",
+      "n": 18,
+      "title": "Faith Brought To Reality By The Spoken Word Part 3",
+      "audio": "courses/faith/audio/18.mp3",
+      "transcript": "courses/faith/transcripts/18.txt",
+      "duration": "29:39",
+      "card": "courses/faith/cards/18.png"
+    },
+    {
+      "course": "faith",
+      "n": 19,
+      "title": "Faith brought To Reality By The Spoken Word Part 4",
+      "audio": "courses/faith/audio/19.mp3",
+      "transcript": "courses/faith/transcripts/19.txt",
+      "duration": "37:03",
+      "card": "courses/faith/cards/19.png"
+    },
+    {
+      "course": "faith",
+      "n": 20,
+      "title": "Failure To Possess The Promises",
+      "audio": "courses/faith/audio/20.mp3",
+      "transcript": "courses/faith/transcripts/20.txt",
+      "duration": "7:47",
+      "card": "courses/faith/cards/20.png"
+    },
+    {
+      "course": "faith",
+      "n": 21,
+      "title": "faith Bonus Material",
+      "audio": "courses/faith/audio/21.mp3",
+      "transcript": "courses/faith/transcripts/21.txt",
+      "duration": "18:31",
+      "card": "courses/faith/cards/21.png"
+    },
+    {
+      "course": "faith",
+      "n": 22,
+      "title": "Faith Is Not Mental Assent Or Emotional Excitement",
+      "audio": "courses/faith/audio/22.mp3",
+      "transcript": "courses/faith/transcripts/22.txt",
+      "duration": "5:34",
+      "card": "courses/faith/cards/22.png"
+    },
+    {
+      "course": "faith",
+      "n": 23,
+      "title": "Our Position For Effective Faith",
+      "audio": "courses/faith/audio/23.mp3",
+      "transcript": "courses/faith/transcripts/23.txt",
+      "duration": "5:24",
+      "card": "courses/faith/cards/23.png"
+    },
+    {
+      "course": "faith",
+      "n": 24,
+      "title": "The Bibles Hall Of Faith",
+      "audio": "courses/faith/audio/24.mp3",
+      "transcript": "courses/faith/transcripts/24.txt",
+      "duration": "9:07",
+      "card": "courses/faith/cards/24.png"
+    },
+    {
+      "course": "faith",
+      "n": 25,
+      "title": "Faith Brought To Reality By The Spoken Word Part 1",
+      "audio": "courses/faith/audio/25.mp3",
+      "transcript": "courses/faith/transcripts/25.txt",
+      "duration": "9:51",
+      "card": "courses/faith/cards/25.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 1,
+      "title": "The Living Kingdom Intro",
+      "audio": "courses/living-kingdom/audio/01.mp3",
+      "transcript": "courses/living-kingdom/transcripts/01.txt",
+      "duration": "2:40",
+      "card": "courses/living-kingdom/cards/01.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 2,
+      "title": "Lesson 1, part 1, Discover The Power Of The Living Kingdom",
+      "audio": "courses/living-kingdom/audio/02.mp3",
+      "transcript": "courses/living-kingdom/transcripts/02.txt",
+      "duration": "26:52",
+      "card": "courses/living-kingdom/cards/02.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 3,
+      "title": "Lesson 1, Part 2, Heavenly Vision track 1.",
+      "audio": "courses/living-kingdom/audio/03.mp3",
+      "transcript": "courses/living-kingdom/transcripts/03.txt",
+      "duration": "27:51",
+      "card": "courses/living-kingdom/cards/03.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 4,
+      "title": "Lesson 1 Part 2, Heavenly Vision Track 2 of 2.",
+      "audio": "courses/living-kingdom/audio/04.mp3",
+      "transcript": "courses/living-kingdom/transcripts/04.txt",
+      "duration": "35:36",
+      "card": "courses/living-kingdom/cards/04.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 5,
+      "title": "Lesson 1,Part 3, The Seven Spirits.",
+      "audio": "courses/living-kingdom/audio/05.mp3",
+      "transcript": "courses/living-kingdom/transcripts/05.txt",
+      "duration": "21:54",
+      "card": "courses/living-kingdom/cards/05.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 6,
+      "title": "Lesson 2 The Spirit Of Rest",
+      "audio": "courses/living-kingdom/audio/06.mp3",
+      "transcript": "courses/living-kingdom/transcripts/06.txt",
+      "duration": "6:16",
+      "card": "courses/living-kingdom/cards/06.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 7,
+      "title": "Lesson 3 Spirit Of Wisdom, Track 1 of 2.",
+      "audio": "courses/living-kingdom/audio/07.mp3",
+      "transcript": "courses/living-kingdom/transcripts/07.txt",
+      "duration": "46:56",
+      "card": "courses/living-kingdom/cards/07.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 8,
+      "title": "Lesson 3 Spirit Of Wisdom, Track 2 Of 2.",
+      "audio": "courses/living-kingdom/audio/08.mp3",
+      "transcript": "courses/living-kingdom/transcripts/08.txt",
+      "duration": "30:15",
+      "card": "courses/living-kingdom/cards/08.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 9,
+      "title": "Lesson 4, Part 1, Spirit Of Understanding",
+      "audio": "courses/living-kingdom/audio/09.mp3",
+      "transcript": "courses/living-kingdom/transcripts/09.txt",
+      "duration": "24:26",
+      "card": "courses/living-kingdom/cards/09.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 10,
+      "title": "Lesson 4, Part 2, His Understanding.",
+      "audio": "courses/living-kingdom/audio/10.mp3",
+      "transcript": "courses/living-kingdom/transcripts/10.txt",
+      "duration": "12:27",
+      "card": "courses/living-kingdom/cards/10.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 11,
+      "title": "Lesson 4, Part 3, A Man Of Understanding",
+      "audio": "courses/living-kingdom/audio/11.mp3",
+      "transcript": "courses/living-kingdom/transcripts/11.txt",
+      "duration": "14:56",
+      "card": "courses/living-kingdom/cards/11.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 12,
+      "title": "Lesson 4, Part 4, What Understanding Does",
+      "audio": "courses/living-kingdom/audio/12.mp3",
+      "transcript": "courses/living-kingdom/transcripts/12.txt",
+      "duration": "13:00",
+      "card": "courses/living-kingdom/cards/12.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 13,
+      "title": "Lesson 5, Part I, Spirit Of Counsel.",
+      "audio": "courses/living-kingdom/audio/13.mp3",
+      "transcript": "courses/living-kingdom/transcripts/13.txt",
+      "duration": "13:07",
+      "card": "courses/living-kingdom/cards/13.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 14,
+      "title": "Lesson 5, Part 2, Cousel,Advice.",
+      "audio": "courses/living-kingdom/audio/14.mp3",
+      "transcript": "courses/living-kingdom/transcripts/14.txt",
+      "duration": "3:35",
+      "card": "courses/living-kingdom/cards/14.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 15,
+      "title": "Lesson 5,Parts 3, 4, 5, To Give Counsel, Man Of Counsel, Combinations-Plans.",
+      "audio": "courses/living-kingdom/audio/15.mp3",
+      "transcript": "courses/living-kingdom/transcripts/15.txt",
+      "duration": "4:47",
+      "card": "courses/living-kingdom/cards/15.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 16,
+      "title": "Lesson 6, Spirit Of Might",
+      "audio": "courses/living-kingdom/audio/16.mp3",
+      "transcript": "courses/living-kingdom/transcripts/16.txt",
+      "duration": "11:13",
+      "card": "courses/living-kingdom/cards/16.png"
+    },
+    {
+      "course": "living-kingdom",
+      "n": 17,
+      "title": "The Spirit of Knowledge Intro",
+      "audio": "courses/living-kingdom/audio/17.mp3",
+      "transcript": "courses/living-kingdom/transcripts/17.txt",
+      "duration": "7:18",
+      "card": "courses/living-kingdom/cards/17.png"
+    },
+    {
+      "course": "sonship",
+      "n": 1,
+      "title": "Intro",
+      "audio": "courses/sonship/audio/01.mp3",
+      "transcript": "courses/sonship/transcripts/01.txt",
+      "duration": "3:24",
+      "card": "courses/sonship/cards/01.png"
+    },
+    {
+      "course": "sonship",
+      "n": 2,
+      "title": "Discover The Power To Become A Son Of God",
+      "audio": "courses/sonship/audio/02.mp3",
+      "transcript": "courses/sonship/transcripts/02.txt",
+      "duration": "34:55",
+      "card": "courses/sonship/cards/02.png"
+    },
+    {
+      "course": "sonship",
+      "n": 3,
+      "title": "The New Creation Part 1",
+      "audio": "courses/sonship/audio/03.mp3",
+      "transcript": "courses/sonship/transcripts/03.txt",
+      "duration": "48:38",
+      "card": "courses/sonship/cards/03.png"
+    },
+    {
+      "course": "sonship",
+      "n": 4,
+      "title": "The New Creation Part 2",
+      "audio": "courses/sonship/audio/04.mp3",
+      "transcript": "courses/sonship/transcripts/04.txt",
+      "duration": "41:06",
+      "card": "courses/sonship/cards/04.png"
+    },
+    {
+      "course": "sonship",
+      "n": 5,
+      "title": "The Blood Of Jesus Contained The Spirit",
+      "audio": "courses/sonship/audio/05.mp3",
+      "transcript": "courses/sonship/transcripts/05.txt",
+      "duration": "27:17",
+      "card": "courses/sonship/cards/05.png"
+    },
+    {
+      "course": "sonship",
+      "n": 6,
+      "title": "Three Reasons Why Jesus Came",
+      "audio": "courses/sonship/audio/06.mp3",
+      "transcript": "courses/sonship/transcripts/06.txt",
+      "duration": "22:32",
+      "card": "courses/sonship/cards/06.png"
+    },
+    {
+      "course": "sonship",
+      "n": 7,
+      "title": "Living As A Son Part 1",
+      "audio": "courses/sonship/audio/07.mp3",
+      "transcript": "courses/sonship/transcripts/07.txt",
+      "duration": "46:03",
+      "card": "courses/sonship/cards/07.png"
+    },
+    {
+      "course": "sonship",
+      "n": 8,
+      "title": "Living As A Son Part 2",
+      "audio": "courses/sonship/audio/08.mp3",
+      "transcript": "courses/sonship/transcripts/08.txt",
+      "duration": "46:45",
+      "card": "courses/sonship/cards/08.png"
+    },
+    {
+      "course": "sonship",
+      "n": 9,
+      "title": "Proof Of Your Sonship",
+      "audio": "courses/sonship/audio/09.mp3",
+      "transcript": "courses/sonship/transcripts/09.txt",
+      "duration": "46:40",
+      "card": "courses/sonship/cards/09.png"
+    },
+    {
+      "course": "sonship",
+      "n": 10,
+      "title": "The True Calling Of God",
+      "audio": "courses/sonship/audio/10.mp3",
+      "transcript": "courses/sonship/transcripts/10.txt",
+      "duration": "44:38",
+      "card": "courses/sonship/cards/10.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 1,
+      "title": "Intro",
+      "audio": "courses/word-of-god/audio/01.mp3",
+      "transcript": "courses/word-of-god/transcripts/01.txt",
+      "duration": "2:08",
+      "card": "courses/word-of-god/cards/01.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 2,
+      "title": "God's Revelation To Us Of His Word",
+      "audio": "courses/word-of-god/audio/02.mp3",
+      "transcript": "courses/word-of-god/transcripts/02.txt",
+      "duration": "44:56",
+      "card": "courses/word-of-god/cards/02.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 3,
+      "title": "Talking To The Downcast Soul",
+      "audio": "courses/word-of-god/audio/03.mp3",
+      "transcript": "courses/word-of-god/transcripts/03.txt",
+      "duration": "24:08",
+      "card": "courses/word-of-god/cards/03.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 4,
+      "title": "principalities, Powers, Dominion, A Vision Of Our Position",
+      "audio": "courses/word-of-god/audio/04.mp3",
+      "transcript": "courses/word-of-god/transcripts/04.txt",
+      "duration": "31:03",
+      "card": "courses/word-of-god/cards/04.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 5,
+      "title": "Principalities, Powers, Dominion, A Vision Of Our Position Part 2",
+      "audio": "courses/word-of-god/audio/05.mp3",
+      "transcript": "courses/word-of-god/transcripts/05.txt",
+      "duration": "10:26",
+      "card": "courses/word-of-god/cards/05.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 6,
+      "title": "Repent! Forgive!",
+      "audio": "courses/word-of-god/audio/06.mp3",
+      "transcript": "courses/word-of-god/transcripts/06.txt",
+      "duration": "17:41",
+      "card": "courses/word-of-god/cards/06.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 7,
+      "title": "Blood Is Alive",
+      "audio": "courses/word-of-god/audio/07.mp3",
+      "transcript": "courses/word-of-god/transcripts/07.txt",
+      "duration": "3:20",
+      "card": "courses/word-of-god/cards/07.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 8,
+      "title": "Living Kingdom",
+      "audio": "courses/word-of-god/audio/08.mp3",
+      "transcript": "courses/word-of-god/transcripts/08.txt",
+      "duration": "15:58",
+      "card": "courses/word-of-god/cards/08.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 9,
+      "title": "Eternal Life",
+      "audio": "courses/word-of-god/audio/09.mp3",
+      "transcript": "courses/word-of-god/transcripts/09.txt",
+      "duration": "15:49",
+      "card": "courses/word-of-god/cards/09.png"
+    },
+    {
+      "course": "word-of-god",
+      "n": 10,
+      "title": "Grow",
+      "audio": "courses/word-of-god/audio/10.mp3",
+      "transcript": "courses/word-of-god/transcripts/10.txt",
+      "duration": "23:34",
+      "card": "courses/word-of-god/cards/10.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 1,
+      "title": "Intro",
+      "audio": "courses/mastering-the-human-mind/audio/01.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/01.txt",
+      "duration": "8:21",
+      "card": "courses/mastering-the-human-mind/cards/01.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 2,
+      "title": "Lesson 1 Part I, II, III, IV, V, VI.",
+      "audio": "courses/mastering-the-human-mind/audio/02.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/02.txt",
+      "duration": "30:05",
+      "card": "courses/mastering-the-human-mind/cards/02.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 3,
+      "title": "Lesson 2 Part I, II, III, IV, V.",
+      "audio": "courses/mastering-the-human-mind/audio/03.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/03.txt",
+      "duration": "27:01",
+      "card": "courses/mastering-the-human-mind/cards/03.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 4,
+      "title": "Lesson 3 ( Lesson 4 in Your Manual ) Part I, II, III, IV.",
+      "audio": "courses/mastering-the-human-mind/audio/04.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/04.txt",
+      "duration": "26:46",
+      "card": "courses/mastering-the-human-mind/cards/04.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 5,
+      "title": "Lesson 4 P, I, II, III, IV, V.",
+      "audio": "courses/mastering-the-human-mind/audio/05.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/05.txt",
+      "duration": "16:34",
+      "card": "courses/mastering-the-human-mind/cards/05.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 6,
+      "title": "Lesson 5 Part I, II, III, IV, V, VI, VII.",
+      "audio": "courses/mastering-the-human-mind/audio/06.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/06.txt",
+      "duration": "15:30",
+      "card": "courses/mastering-the-human-mind/cards/06.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 7,
+      "title": "Lesson 6 Part I, II, III, IV, V, VI.",
+      "audio": "courses/mastering-the-human-mind/audio/07.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/07.txt",
+      "duration": "33:43",
+      "card": "courses/mastering-the-human-mind/cards/07.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 8,
+      "title": "Lesson 7 Part I, II, III, IV.",
+      "audio": "courses/mastering-the-human-mind/audio/08.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/08.txt",
+      "duration": "9:20",
+      "card": "courses/mastering-the-human-mind/cards/08.png"
+    },
+    {
+      "course": "mastering-the-human-mind",
+      "n": 9,
+      "title": "Lesson 8 Part I, II, III, IV, V, VI, VII.",
+      "audio": "courses/mastering-the-human-mind/audio/09.mp3",
+      "transcript": "courses/mastering-the-human-mind/transcripts/09.txt",
+      "duration": "17:00",
+      "card": "courses/mastering-the-human-mind/cards/09.png"
+    }
+  ]
+}

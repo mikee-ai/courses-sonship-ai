@@ -1,0 +1,104 @@
+{
+  "overview": "This lesson emphasizes that true faith is not merely intellectual assent or emotional excitement but a deep, steadfast assurance rooted in God's promises. It explores how genuine faith works patiently and brings about God's perfect will, contrasting it with the superficiality of presumption. The lesson also highlights the importance of maintaining a relationship with the Spirit of faith to experience its transformative power.",
+  "key_teachings": [
+    {
+      "heading": "Faith is not mental assent",
+      "detail": "True faith involves more than just understanding and agreeing intellectually; it requires a deep, steadfast assurance rooted in God's promises."
+    },
+    {
+      "heading": "Faith is not emotional excitement",
+      "detail": "Emotional zeal without genuine faith will eventually fail because true faith must be based on a relationship with the Spirit of faith."
+    },
+    {
+      "heading": "Presumption vs. True Faith",
+      "detail": "Presumption lacks a deep, steadfast assurance and often leads to failure, while true faith works patiently and brings about God's perfect will."
+    },
+    {
+      "heading": "Maintaining Relationship with Faith",
+      "detail": "Having a relationship with the Spirit of faith is crucial for experiencing its transformative power and overcoming every circumstance."
+    },
+    {
+      "heading": "Faith as a Position of Rest",
+      "detail": "True faith provides confident assurance in what God has already completed, bringing rest and confidence to believers."
+    }
+  ],
+  "scriptures": [
+    {
+      "ref": "Hebrews 11:1",
+      "note": "Describes the nature of true faith as being based on the testimony of those who have trusted in God."
+    },
+    {
+      "ref": "Luke 22:54-62",
+      "note": "Illustrates the contrast between Peter's initial declaration of faith and his denial, highlighting the importance of genuine faith."
+    },
+    {
+      "ref": "Romans 7:4",
+      "note": "Emphasizes that we are no longer under the law but in Christ, where our life is now lived by His faith."
+    },
+    {
+      "ref": "1 Corinthians 15:20-23",
+      "note": "Highlights the resurrection of Christ as the foundation for our faith and hope."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Presumption",
+      "definition": "An attitude toward God's Word that agrees intellectually but lacks a deep, steadfast assurance."
+    },
+    {
+      "term": "Mental Assent",
+      "definition": "Accepting something intellectually without necessarily believing it deeply or with confidence."
+    },
+    {
+      "term": "Emotional Excitement",
+      "definition": "A temporary state of zeal or enthusiasm that does not sustain true faith over time."
+    }
+  ],
+  "reflection_questions": [
+    "How do you distinguish between mental assent and genuine faith in your own life?",
+    "Can you recall a time when emotional excitement led to a failure of faith? What did you learn from this experience?",
+    "What steps can you take to ensure that your faith is not just intellectual but also deeply rooted in God's promises?",
+    "How does maintaining a relationship with the Spirit of faith impact your daily life and decision-making?",
+    "In what ways do you see true faith as providing rest and assurance, especially during challenging times?"
+  ],
+  "application": [
+    "Pray regularly to cultivate a deeper relationship with the Spirit of faith.",
+    "Study the Bible diligently to understand God's promises more deeply.",
+    "Practice patience in trusting God's timing for your circumstances.",
+    "Seek out mentors or fellow believers who can help you maintain genuine faith.",
+    "Reflect on times when you have failed due to lack of true faith and commit to growing in this area."
+  ],
+  "quotes": [
+    "Faith is not mental assent or emotional excitement. Faith is not an intellectual exercise.",
+    "Presumption has no real root in God's word. It agrees intellectually with God's word, but is very superficial.",
+    "Having that relationship with faith is the most important thing that you can have next to a relationship with God."
+  ],
+  "further_study": [
+    {
+      "resource": "Hebrews 11:6",
+      "why": "Explores the power of faith and its ability to move mountains."
+    },
+    {
+      "resource": "James 2:14-26",
+      "why": "Discusses the nature of true faith and its practical application in daily life."
+    },
+    {
+      "resource": "Ephesians 3:16-19",
+      "why": "Highlights God's power working in believers' lives through faith."
+    },
+    {
+      "resource": "Matthew 17:20",
+      "why": "Illustrates how faith can move mountains, emphasizing the power of genuine belief."
+    },
+    {
+      "resource": "Philippians 4:6-7",
+      "why": "Encourages a heart of rest and trust in God's provision, aligning with the lesson on true faith."
+    }
+  ],
+  "_generated": {
+    "model": "qwen2.5:7b-instruct",
+    "title": "Faith Is Not Mental Assent Or Emotional Excitement",
+    "n": 22,
+    "course": "faith"
+  }
+}

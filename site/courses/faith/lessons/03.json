@@ -1,0 +1,92 @@
+{
+  "overview": "This lesson explores four distinct kinds of faith as Jesus described: dead faith without works, saving faith through grace and works, temporary faith that wavers in trials, and faith with works that is obedient to God's commandments. Understanding these different types of faith helps us discern true biblical faith from mere intellectual assent or fleeting belief. The lesson emphasizes the importance of active faith that produces good works as evidence of genuine saving faith.",
+  "key_teachings": [
+    {
+      "heading": "Dead Faith",
+      "detail": "Faith without works is considered dead and ineffective, as exemplified by James 2:17-26. It lacks any productive action or manifestation."
+    },
+    {
+      "heading": "Saving Faith",
+      "detail": "This type of faith is a gift from God through grace, found in Ephesians 2:8-9, and involves both belief and good works to demonstrate its reality."
+    },
+    {
+      "heading": "Temporary Faith",
+      "detail": "Faith that wavers during trials or temptations, as described in Luke 8:13. It may initially appear strong but can falter when tested."
+    },
+    {
+      "heading": "Faith with Works",
+      "detail": "True faith is active and produces good works, as emphasized by James 2:14-26. Obedience to God's commandments shows the reality of one’s faith."
+    }
+  ],
+  "scriptures": [
+    {
+      "ref": "James 2:17-26",
+      "note": "Illustrates that faith without works is dead and ineffective."
+    },
+    {
+      "ref": "Ephesians 2:8-9",
+      "note": "Describes saving faith as a gift of God through grace."
+    },
+    {
+      "ref": "Luke 8:13",
+      "note": "Portrays temporary faith that may waver during trials."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Dead Faith",
+      "definition": "Faith without any productive action or manifestation, considered ineffective and worthless."
+    },
+    {
+      "term": "Saving Faith",
+      "definition": "A gift of God through grace, involving both belief and good works to demonstrate its reality."
+    },
+    {
+      "term": "Temporary Faith",
+      "definition": "Faith that may appear strong initially but wavers during trials or temptations."
+    }
+  ],
+  "reflection_questions": [
+    "How can you tell the difference between dead faith and saving faith in your own life?",
+    "What are some practical ways to demonstrate that your faith is not just intellectual assent, but also active and productive?",
+    "Can you think of a time when your faith wavered during a trial or temptation? How did it affect your relationship with God?",
+    "How can the concept of temporary faith encourage us to remain steadfast in our beliefs even when faced with challenges?",
+    "In what ways does grace play a role in saving faith according to Ephesians 2:8-9?"
+  ],
+  "application": [
+    "Pray for discernment to recognize and cultivate saving faith over dead faith in your life.",
+    "Seek opportunities to demonstrate your faith through good works, even if it means stepping out of your comfort zone.",
+    "Study the parable of the sower (Luke 8:13) to understand how temporary faith can be identified and overcome.",
+    "Engage with community members who exemplify faith with works to learn from their examples and seek accountability.",
+    "Regularly examine your own life for evidence of active, saving faith through self-reflection and seeking God’s guidance."
+  ],
+  "quotes": [
+    "\"Are you willing to be shown proof, you foolish, unproductive fellow, that faith apart from good works is dead, inactive, ineffective, and worthless?\"",
+    "\"Even so, faith, if it hath not works, is dead, being alone.\"",
+    "\"Faith with works. That means obedience to following out and to receiving from God the manifestation of this faith.\""
+  ],
+  "further_study": [
+    {
+      "resource": "James 2:14-26",
+      "why": "To gain a deeper understanding of the characteristics of dead and active faith."
+    },
+    {
+      "resource": "Ephesians 2:8-9",
+      "why": "To explore the concept of saving faith as a gift from God through grace."
+    },
+    {
+      "resource": "Luke 8:13",
+      "why": "To understand the nature of temporary faith and how to overcome it."
+    },
+    {
+      "resource": "Matthew 7:24-27",
+      "why": "To learn about building one's life on solid, active faith rather than just intellectual belief."
+    }
+  ],
+  "_generated": {
+    "model": "qwen2.5:7b-instruct",
+    "title": "Four Kinds Of faith",
+    "n": 3,
+    "course": "faith"
+  }
+}

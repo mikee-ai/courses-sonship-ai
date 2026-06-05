@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sonship Courses — Free Audio Teaching</title>
+	<meta name="description" content="Free, full-length audio courses — no sign-up, no cost. Listen to complete teaching series on Faith, Sonship, the Living Kingdom, the Word of God, and Mastering the Human Mind.">
+	<link rel="icon" type="image/svg+xml" href="favicon.svg">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Sonship Courses — Free Audio Teaching">
+	<meta property="og:description" content="Five complete audio teaching series. Every session, every workbook. No sign-up, no paywall.">
+	<meta property="og:image" content="https://courses.sonship.ai/og.png">
+	<meta property="og:url" content="https://courses.sonship.ai/">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Sonship Courses — Free Audio Teaching">
+	<meta name="twitter:image" content="https://courses.sonship.ai/og.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+	<div class="ambient-background"><div class="orb orb-1"></div><div class="orb orb-3"></div></div>
+	<nav class="navbar text-white" style="background: rgba(10, 11, 15, 0.9); border-bottom: 1px solid var(--glass-border);">
+		<div class="nav-container">
+			<a href="index.html" class="logo" style="text-decoration: none;">
+				<span class="logo-mark">S</span>
+				<span class="logo-text">Sonship · Courses</span>
+			</a>
+			<div class="nav-links">
+				<a href="https://sonship.ai">sonship.ai</a>
+				<a href="index.html">Courses</a>
+			</div>
+		</div>
+	</nav>
+
+	<main class="wrap">
+		<section class="hero">
+			<span class="subheading">Free · Full Courses · No Sign-Up</span>
+			<h1>Listen to the whole thing. Free.</h1>
+			<p>Complete audio teaching series — every session, every workbook, openly available. No account, no email, no paywall. Press play.</p>
+			<div class="free-badge">✦ 100% Free — No Opt-In Required</div>
+		</section>
+		<div class="course-grid" id="grid">
+			<div class="text-muted" style="grid-column: 1/-1; text-align:center;">Loading courses…</div>
+		</div>
+	</main>
+
+	<footer>
+		<p>Sonship Courses · teaching from World Missions Ministries · <a href="https://sonship.ai">sonship.ai</a></p>
+	</footer>
+
+	<script>
+		function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+		fetch('data/courses.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
+			const grid = document.getElementById('grid');
+			grid.innerHTML = data.courses.map(c => `
+				<a class="course-card" href="course.html?c=${encodeURIComponent(c.slug)}">
+					<img class="cover" src="${esc(c.cover)}" alt="${esc(c.title)} cover" loading="lazy">
+					<div class="card-body">
+						<h2>${esc(c.title)}</h2>
+						<div class="card-sub">${esc(c.subtitle)}</div>
+						<div class="card-meta">${c.lesson_count} sessions${c.workbook ? ' · workbook' : ''}</div>
+					</div>
+				</a>`).join('');
+		}).catch(err => {
+			console.error(err);
+			document.getElementById('grid').innerHTML = '<div class="text-muted" style="grid-column:1/-1;text-align:center;">Could not load courses.</div>';
+		});
+	</script>
+</body>
+</html>

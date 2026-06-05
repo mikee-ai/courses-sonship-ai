@@ -1,0 +1,94 @@
+{
+  "overview": "This lesson introduces the concept of the Living Kingdom as part of the World Mission School of Ministry's curriculum. It emphasizes the importance of understanding one’s identity in Christ and the power derived from being seated with Him. The course is structured into eight parts, each focusing on different aspects such as the seven spirits, rest, wisdom, relationships, and more. This lesson sets a foundation for deeper exploration of these themes, encouraging students to engage deeply with the Word of God.",
+  "key_teachings": [
+    {
+      "heading": "Being Seated with Christ",
+      "detail": "The power of the living kingdom comes from being seated with Christ, which sets us free from the law of sin and death. This identity in Christ is foundational for understanding our role in His kingdom."
+    },
+    {
+      "heading": "Living Kingdom",
+      "detail": "Everything in God's kingdom is a living being, including His word which gives life. As sons in this kingdom, we have access to its treasures and riches."
+    },
+    {
+      "heading": "Foundation of the Course",
+      "detail": "The course builds on the first three primary requirements: the Word of God, faith, and the reality of sonship, providing a strong foundation for spiritual growth."
+    },
+    {
+      "heading": "Engagement with Scripture",
+      "detail": "Students are encouraged to take notes and engage deeply with the Word, ensuring a solid understanding and application of its teachings."
+    }
+  ],
+  "scriptures": [
+    {
+      "ref": "Colossians 3:1",
+      "note": "Introduces the concept of being seated with Christ in heavenly places."
+    },
+    {
+      "ref": "Romans 8:2",
+      "note": "Emphasizes freedom from sin through the law of the spirit of life in Christ."
+    },
+    {
+      "ref": "Hebrews 10:38",
+      "note": "Encourages perseverance and engagement with God’s word."
+    },
+    {
+      "ref": "John 1:4",
+      "note": "Highlights that the Word gives life, paralleling the living nature of the kingdom."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Living Kingdom",
+      "definition": "A concept where everything in God's realm is alive, and as sons in this kingdom, believers have access to its treasures and riches."
+    },
+    {
+      "term": "Seated with Christ",
+      "definition": "An identity in Christ that sets us free from the law of sin and death, providing power for living in the kingdom."
+    },
+    {
+      "term": "Seven Spirits",
+      "definition": "Refers to the sevenfold ministry of the Holy Spirit as mentioned in Revelation 1:4, which will be explored in part one of the course."
+    }
+  ],
+  "reflection_questions": [
+    "How does your identity as a son or daughter of God influence your daily life and decisions?",
+    "What specific ways can you apply the concept of being seated with Christ in your current circumstances?",
+    "Reflect on how engaging deeply with Scripture, like taking notes, can enhance your spiritual growth.",
+    "In what areas of your life do you feel the need for more wisdom or rest? How might these be addressed through the teachings in this course?"
+  ],
+  "application": [
+    "Attend all sessions and take detailed notes to ensure a deep understanding of each topic.",
+    "Read and meditate on Colossians 3:1 daily, focusing on your identity in Christ.",
+    "Pray for wisdom and rest as you engage with the teachings throughout the course.",
+    "Participate actively in discussions and share insights from the Scriptures."
+  ],
+  "quotes": [
+    "\"The power of the living kingdom comes from being seated with Christ.\"",
+    "\"Everything in His kingdom is a living being. His word is life.\"",
+    "\"We are sons in that kingdom. Colossians 3, verse 1.\""
+  ],
+  "further_study": [
+    {
+      "resource": "Colossians 2:6-7",
+      "why": "These verses further explain the concept of being rooted and grounded in Christ, reinforcing the foundation of the course."
+    },
+    {
+      "resource": "Revelation 1:4",
+      "why": "This passage introduces the seven spirits of God, which are key to understanding part one of the course."
+    },
+    {
+      "resource": "John 17:3",
+      "why": "Jesus' prayer for unity among believers can be a guide as you engage with others in this course."
+    },
+    {
+      "resource": "Philippians 2:5-11",
+      "why": "This passage teaches about humility and Christ-like living, which are essential for understanding the spirit of rest."
+    }
+  ],
+  "_generated": {
+    "model": "qwen2.5:7b-instruct",
+    "title": "The Living Kingdom Intro",
+    "n": 1,
+    "course": "living-kingdom"
+  }
+}

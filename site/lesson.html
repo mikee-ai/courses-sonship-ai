@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Loading… · Sonship Courses</title>
+	<link rel="icon" type="image/svg+xml" href="favicon.svg">
+	<meta property="og:type" content="article">
+	<meta property="og:title" content="Sonship Courses">
+	<meta property="og:image" content="https://courses.sonship.ai/og.png">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+	<div class="ambient-background"><div class="orb orb-1"></div><div class="orb orb-3"></div></div>
+	<nav class="navbar text-white" style="background: rgba(10, 11, 15, 0.9); border-bottom: 1px solid var(--glass-border);">
+		<div class="nav-container">
+			<a href="index.html" class="logo" style="text-decoration: none;">
+				<span class="logo-mark">S</span>
+				<span class="logo-text">Sonship · Courses</span>
+			</a>
+			<div class="nav-links">
+				<a href="index.html">All Courses</a>
+				<a id="nav-course" href="#">Course</a>
+			</div>
+		</div>
+	</nav>
+
+	<main class="lesson-wrap" id="root">
+		<div class="text-muted">Loading…</div>
+	</main>
+
+	<footer>
+		<p>Sonship Courses · <a href="index.html">all courses</a> · <a href="https://sonship.ai">sonship.ai</a></p>
+	</footer>
+
+	<script>
+		function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+		async function load() {
+			const params = new URLSearchParams(location.search);
+			const slug = params.get('c');
+			const n = parseInt(params.get('n') || '1', 10);
+			const data = await (await fetch('data/courses.json', { cache: 'no-store' })).json();
+			const course = data.courses.find(c => c.slug === slug);
+			const root = document.getElementById('root');
+			if (!course) { root.innerHTML = '<div class="text-muted">Lesson not found. <a href="index.html">All courses</a></div>'; return; }
+			const lessons = data.lessons.filter(l => l.course === slug).sort((a,b) => a.n - b.n);
+			const lesson = lessons.find(l => l.n === n) || lessons[0];
+			const idx = lessons.indexOf(lesson);
+			const prev = idx > 0 ? lessons[idx-1] : null;
+			const next = idx < lessons.length-1 ? lessons[idx+1] : null;
+			document.title = `${course.title} · ${lesson.n}. ${lesson.title}`;
+			const setMeta = (k, v) => { const m = document.querySelector(`meta[property="${k}"]`); if (m && v) m.setAttribute('content', v); };
+			setMeta('og:title', `${course.title} · ${lesson.n}. ${lesson.title}`);
+			if (lesson.card) setMeta('og:image', new URL(lesson.card, location.href).href);
+			const courseUrl = `course.html?c=${encodeURIComponent(slug)}`;
+			document.getElementById('nav-course').href = courseUrl;
+			document.getElementById('nav-course').textContent = course.title;
+
+			let actions = '';
+			if (course.workbook) actions = `<div class="l-actions"><a class="btn" href="${esc(course.workbook)}" target="_blank" rel="noopener">⬇ Course Workbook (PDF)</a></div>`;
+
+			root.innerHTML = `
+				<a class="l-eyebrow" href="${courseUrl}" style="color:var(--text-muted);text-decoration:none;display:inline-block;margin-bottom:14px;">← ${esc(course.title)} · Session ${lesson.n} of ${lessons.length}</a>
+				<h1 class="sr-only">Session ${lesson.n}: ${esc(lesson.title)}</h1>
+				${lesson.card ? `<img class="l-card" src="${esc(lesson.card)}" alt="Session ${lesson.n}: ${esc(lesson.title)}">` : `<h1 class="l-title">${esc(lesson.title)}</h1>`}
+				<audio controls preload="none" src="${esc(lesson.audio)}"></audio>
+				${actions}
+				<div class="sg" id="studyguide"></div>
+				<details class="transcript" id="transcript" hidden>
+					<summary>Full transcript</summary>
+					<div class="body" id="transcript-body"></div>
+				</details>
+				<div class="l-nav">
+					<a href="${prev ? 'lesson.html?c='+encodeURIComponent(slug)+'&n='+prev.n : '#'}" class="${prev ? '' : 'disabled'}">← Previous</a>
+					<a href="${courseUrl}">All sessions</a>
+					<a href="${next ? 'lesson.html?c='+encodeURIComponent(slug)+'&n='+next.n : '#'}" class="${next ? '' : 'disabled'}">Next →</a>
+				</div>`;
+
+			// Lazy-load transcript; show only if present and non-empty (so it appears once the batch finishes)
+			if (lesson.transcript) {
+				try {
+					const r = await fetch(lesson.transcript, { cache: 'no-store' });
+					if (r.ok) {
+						const t = (await r.text()).trim();
+						if (t) {
+							document.getElementById('transcript-body').textContent = t;
+							document.getElementById('transcript').hidden = false;
+						}
+					}
+				} catch (e) { /* transcript not ready yet — leave hidden */ }
+			}
+
+			// Study guide (LLM-generated full lesson) — lazy load; render only if present
+			try {
+				const gr = await fetch(`courses/${slug}/lessons/${String(lesson.n).padStart(2,'0')}.json`, { cache: 'no-store' });
+				if (gr.ok) renderGuide(await gr.json());
+			} catch (e) { /* guide not ready yet */ }
+		}
+
+		function renderGuide(d) {
+			const sec = (eyebrow, title, inner) => `<div class="sg-block"><span class="sg-eyebrow">${eyebrow}</span><h2>${title}</h2>${inner}</div>`;
+			let h = '';
+			if (d.overview) h += `<div class="sg-block"><div class="overview">${String(d.overview).split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div></div>`;
+			if (d.key_teachings && d.key_teachings.length) h += sec('The Teaching', 'Key Teachings', d.key_teachings.map(t => `<div class="teaching"><h3>${esc(t.heading)}</h3><p>${esc(t.detail)}</p></div>`).join(''));
+			if (d.scriptures && d.scriptures.length) h += sec('Scripture', 'Scripture References', d.scriptures.map(s => `<div class="scripture"><span class="ref">${esc(s.ref)}</span><span class="note">${esc(s.note)}</span></div>`).join(''));
+			if (d.key_terms && d.key_terms.length) h += sec('Glossary', 'Key Terms', d.key_terms.map(t => `<div class="term"><span class="t">${esc(t.term)}</span> — <span class="d">${esc(t.definition)}</span></div>`).join(''));
+			if (d.reflection_questions && d.reflection_questions.length) h += sec('Reflect', 'Reflection Questions', `<ol class="sg-list">${d.reflection_questions.map(q => `<li>${esc(q)}</li>`).join('')}</ol>`);
+			if (d.application && d.application.length) h += sec('Live It', 'Application', `<ul class="sg-list">${d.application.map(a => `<li>${esc(a)}</li>`).join('')}</ul>`);
+			if (d.quotes && d.quotes.length) h += sec('In His Words', 'Notable Quotes', d.quotes.map(q => `<blockquote class="quote">${esc(q)}</blockquote>`).join(''));
+			if (d.further_study && d.further_study.length) h += sec('Go Deeper', 'Further Study', d.further_study.map(f => `<div class="further"><span class="r">${esc(f.resource)}</span> — <span class="w">${esc(f.why)}</span></div>`).join(''));
+			document.getElementById('studyguide').innerHTML = h;
+		}
+		load().catch(err => { console.error(err); document.getElementById('root').innerHTML = '<div class="text-muted">Error loading lesson.</div>'; });
+	</script>
+</body>
+</html>

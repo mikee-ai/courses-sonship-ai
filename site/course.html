@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Loading… · Sonship Courses</title>
+	<link rel="icon" type="image/svg+xml" href="favicon.svg">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Sonship Courses">
+	<meta property="og:image" content="https://courses.sonship.ai/og.png">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+	<div class="ambient-background"><div class="orb orb-1"></div><div class="orb orb-3"></div></div>
+	<nav class="navbar text-white" style="background: rgba(10, 11, 15, 0.9); border-bottom: 1px solid var(--glass-border);">
+		<div class="nav-container">
+			<a href="index.html" class="logo" style="text-decoration: none;">
+				<span class="logo-mark">S</span>
+				<span class="logo-text">Sonship · Courses</span>
+			</a>
+			<div class="nav-links">
+				<a href="https://sonship.ai">sonship.ai</a>
+				<a href="index.html">All Courses</a>
+			</div>
+		</div>
+	</nav>
+
+	<main class="wrap" id="root">
+		<div class="text-muted" style="margin:60px 0;">Loading…</div>
+	</main>
+
+	<footer>
+		<p>Sonship Courses · <a href="index.html">all courses</a> · <a href="https://sonship.ai">sonship.ai</a></p>
+	</footer>
+
+	<script>
+		function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+		async function load() {
+			const slug = new URLSearchParams(location.search).get('c');
+			const data = await (await fetch('data/courses.json', { cache: 'no-store' })).json();
+			const course = data.courses.find(c => c.slug === slug);
+			const root = document.getElementById('root');
+			if (!course) { root.innerHTML = '<div class="text-muted" style="margin:60px 0;">Course not found. <a href="index.html">All courses</a></div>'; return; }
+			document.title = `${course.title} · Sonship Courses`;
+			const setMeta = (k, v) => { const m = document.querySelector(`meta[property="${k}"]`); if (m && v) m.setAttribute('content', v); };
+			setMeta('og:title', `${course.title} · Sonship Courses`);
+			setMeta('og:description', course.subtitle || '');
+			if (course.og) setMeta('og:image', new URL(course.og, location.href).href);
+			const lessons = data.lessons.filter(l => l.course === slug).sort((a,b) => a.n - b.n);
+			let actions = `<a class="btn primary" href="lesson.html?c=${encodeURIComponent(slug)}&n=${lessons[0]?lessons[0].n:1}">▶ Start course</a>`;
+			if (course.workbook) actions += `<a class="btn" href="${esc(course.workbook)}" target="_blank" rel="noopener">⬇ Workbook (PDF)</a>`;
+			root.innerHTML = `
+				<div class="course-head">
+					<img class="cover" src="${esc(course.cover)}" alt="${esc(course.title)} cover">
+					<div>
+						<span class="subheading">Free Audio Course · ${lessons.length} sessions</span>
+						<h1>${esc(course.title)}</h1>
+						<div class="c-sub">${esc(course.description || course.subtitle)}</div>
+						<div class="l-actions">${actions}</div>
+					</div>
+				</div>
+				<ol class="lesson-list">${lessons.map(l => `
+					<li><a href="lesson.html?c=${encodeURIComponent(slug)}&n=${l.n}">
+						<span class="ln-num">${l.n}</span>
+						<span class="ln-title">${esc(l.title)}</span>
+						<span class="ln-dur">${esc(l.duration||'')}</span>
+					</a></li>`).join('')}</ol>`;
+		}
+		load().catch(err => { console.error(err); document.getElementById('root').innerHTML = '<div class="text-muted" style="margin:60px 0;">Error loading course.</div>'; });
+	</script>
+</body>
+</html>

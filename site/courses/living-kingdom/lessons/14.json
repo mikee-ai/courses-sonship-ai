@@ -1,0 +1,104 @@
+{
+  "overview": "This lesson delves into the importance of understanding and recognizing the spirit of counsel as it pertains to wisdom and faith. The speaker uses various passages from the Psalms, Isaiah, Proverbs, and other books to illustrate that God’s counsel is steadfast and beneficial, while human counsel can often lead to calamity if not aligned with divine will. This lesson emphasizes the need for believers to seek and follow God's counsel in their lives.",
+  "key_teachings": [
+    {
+      "heading": "God's Counsel",
+      "detail": "The lesson highlights that God’s counsel is unchanging and beneficial, as seen in Psalm 33:11 where it states 'The counsel of the Lord standeth forever.'"
+    },
+    {
+      "heading": "Avoiding Evil Counsel",
+      "detail": "It warns against following evil or ungodly advice, citing Psalm 1:1 which says 'Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.'"
+    },
+    {
+      "heading": "Faith and Counsel",
+      "detail": "The lesson explains how faith aligns with God's counsel, as seen in Proverbs 1:35 where it states 'But they would not do my counsel, so that when calamity came, it overtook them.'"
+    },
+    {
+      "heading": "Wisdom’s Role",
+      "detail": "It introduces wisdom as a personified entity that offers sound advice and understanding, as described in Proverbs 8:12-14 where it states 'I am wisdom. I hate evil and pride and arrogancy and the evil way in the forward mouth do I hate.'"
+    }
+  ],
+  "scriptures": [
+    {
+      "ref": "Psalm 1:1",
+      "note": "Illustrates the blessings of avoiding ungodly counsel."
+    },
+    {
+      "ref": "Psalm 33:11",
+      "note": "Emphasizes that God’s counsel is eternal and beneficial."
+    },
+    {
+      "ref": "Isaiah 58:9-10",
+      "note": "Highlights how God's counsel leads to faith, while disobedience brings calamity."
+    },
+    {
+      "ref": "Proverbs 1:35",
+      "note": "Warns against ignoring God's counsel leading to negative consequences."
+    },
+    {
+      "ref": "Proverbs 8:12-14",
+      "note": "Introduces wisdom as a source of sound advice and understanding."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Counsel of the Lord",
+      "definition": "Refers to divine guidance and direction that is unchanging and beneficial."
+    },
+    {
+      "term": "Evil Counsel",
+      "definition": "Advisory or guidance from ungodly sources, often leading to negative outcomes."
+    },
+    {
+      "term": "Faith",
+      "definition": "Trust in God's counsel and His promises, which leads to positive spiritual and temporal results."
+    }
+  ],
+  "reflection_questions": [
+    "How can you identify when advice is coming from a godly or ungodly source?",
+    "In what ways have you experienced the benefits of following God’s counsel in your life?",
+    "What steps can you take to ensure that you are always seeking and listening for God's counsel in your decisions?",
+    "Can you recall a time when ignoring God’s counsel led to negative consequences? How did this experience shape your understanding of faith and obedience?",
+    "How does the concept of wisdom as a personified entity influence your approach to making important life decisions?"
+  ],
+  "application": [
+    "Pray daily for discernment in seeking and recognizing God's counsel.",
+    "Seek out mentors or spiritual leaders who can guide you in aligning with God’s will.",
+    "Read Proverbs and other wisdom literature regularly to gain insight into wise decision-making.",
+    "Reflect on past decisions where you may have ignored God's counsel, and seek forgiveness and renewal.",
+    "Participate in small groups or Bible studies that focus on understanding and applying biblical principles."
+  ],
+  "quotes": [
+    "\"Blessed is the man that walketh not in the counsel of the ungodly\"",
+    "\"The Lord bringeth the counsel of the heathen to nothing. He maketh the devices of the people of none effect.\"",
+    "\"I am wisdom. I hate evil and pride and arrogancy and the evil way in the forward mouth do I hate.\""
+  ],
+  "further_study": [
+    {
+      "resource": "1 Corinthians 2:6-16",
+      "why": "Explores the divine nature of God's counsel and its contrast with human wisdom."
+    },
+    {
+      "resource": "James 1:5-8",
+      "why": "Teaches about seeking wisdom from above, which aligns with understanding God’s counsel."
+    },
+    {
+      "resource": "Ephesians 5:15-17",
+      "why": "Encourages believers to walk wisely and live in accordance with God's will."
+    },
+    {
+      "resource": "Psalm 32:8",
+      "why": "Emphasizes the importance of not withholding God's counsel from others."
+    },
+    {
+      "resource": "Proverbs 4:6-9",
+      "why": "Offers practical advice on how to gain wisdom and understanding, aligning with the lesson’s teachings."
+    }
+  ],
+  "_generated": {
+    "model": "qwen2.5:7b-instruct",
+    "title": "Lesson 5, Part 2, Cousel,Advice.",
+    "n": 14,
+    "course": "living-kingdom"
+  }
+}
